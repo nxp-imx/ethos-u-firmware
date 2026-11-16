@@ -2,23 +2,23 @@
   "SPDXID": "SPDXRef-DOCUMENT",
   "spdxVersion": "SPDX-2.3",
   "creationInfo": {
-    "created": "2026-08-25T03:29:40Z",
+    "created": "2026-11-15T12:32:33Z",
     "creators": [
       "Organization: NXP"
     ],
     "licenseListVersion": "3.28"
   },
-  "name": "ethos-u-firmware-lf-6.18.37-2.1.0",
+  "name": "ethos-u-firmware-lf-6.18.54-2.2.0",
   "dataLicense": "CC0-1.0",
-  "documentNamespace": "https://nxp.com/spdx/595e686b-f163-4553-9109-c7cf1dd7aaf1",
+  "documentNamespace": "https://nxp.com/spdx/4e566496-f9ce-4618-bb3d-a7a398caaaaa",
   "packages": [
     {
-      "SPDXID": "SPDXRef-package-595e686b-f163-4553-9109-c7cf1dd7aaf1",
+      "SPDXID": "SPDXRef-package-4e566496-f9ce-4618-bb3d-a7a398caaaaa",
       "name": "ethos-u-firmware",
-      "versionInfo": "lf-6.18.37-2.1.0",
-      "licenseConcluded": "Apache-2.0",
-      "licenseDeclared": "Apache-2.0",
-      "downloadLocation": "https://github.com/nxp-imx/ethos-u-firmware -b lf-6.18.37-2.1.0",
+      "versionInfo": "lf-6.18.54-2.2.0",
+      "licenseConcluded": "(Apache-2.0)",
+      "licenseDeclared": "(Apache-2.0)",
+      "downloadLocation": "https://github.com/nxp-imx/ethos-u-firmware -b lf-6.18.54-2.2.0",
       "originator": "Organization: NXP",
       "supplier": "NOASSERTION",
       "externalRefs": [],
@@ -29,7 +29,7 @@
     {
       "spdxElementId": "SPDXRef-DOCUMENT",
       "relationshipType": "DESCRIBES",
-      "relatedSpdxElement": "SPDXRef-package-595e686b-f163-4553-9109-c7cf1dd7aaf1"
+      "relatedSpdxElement": "SPDXRef-package-4e566496-f9ce-4618-bb3d-a7a398caaaaa"
     }
   ]
 }
